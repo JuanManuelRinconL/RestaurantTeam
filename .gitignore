@@ -1,0 +1,91 @@
+# ========================================
+# GITIGNORE PARA PROYECTO SPRING BOOT
+# ========================================
+
+# Archivos compilados de Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+
+# Directorios de build
+target/
+build/
+out/
+
+# Archivos de IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Archivos de configuración local
+application-local.properties
+application-dev.properties
+
+# Archivos de base de datos
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de Maven
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Archivos de Spring Boot
+spring-boot-*.jar
+
+# Archivos de Node.js (si se usa)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Archivos de documentación generada
+docs/generated/
+
+# Archivos de testing
+test-results/
+coverage/
+
+# Archivos de configuración de base de datos
+database/
+*.sql
+
+# Archivos de configuración de servidor
+server/
+*.conf
+
+# Archivos de backup
+*.bak
+*.backup
+
+# Archivos de configuración de usuario
+user.properties
+user.xml
